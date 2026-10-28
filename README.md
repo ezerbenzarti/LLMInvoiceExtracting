@@ -1,7 +1,7 @@
 # LLM Invoice Extractor
 
 Extracts structured data from invoice images/PDFs using **Qwen2.5-VL-3B-Instruct**
-hosted on LLM Studio at `http://172.28.100.38:5757`.
+hosted on LLM Studio.
 
 ## Setup
 
